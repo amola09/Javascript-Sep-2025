@@ -1,0 +1,13 @@
+let a = 10
+console.log(a)
+
+var b = true 
+b = false  // 
+console.log(b)
+
+const c = "sita" 
+c = 10           // we can not reassign or update the value
+console.log(c)
+
+
+
